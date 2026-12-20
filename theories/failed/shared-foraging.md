@@ -21,7 +21,7 @@ and [Teloni et al., Table 1](../../SOURCES.md#s95t-norway-deployment-clocks)
 let us align three wearers **without matching their behavior**.
 
 On 18 July 2005 in Norway, add the reported seconds since tag-on
-to 13:05:47, 14:43:15 and 16:57:12 UTC for sw05_199a, b and c.
+to 13:05:47, 14:43:15 and 16:57:12 on the Table 1 clock for sw05_199a, b and c.
 Continue through midnight. One deployment day, three individuals.
 Teloni et al. report separate sightings except for a single surface
 observation of a and b within a few hundred metres. There are no
@@ -29,6 +29,14 @@ continuous pair distances here. Treat each buzz as a possible feeding
 attempt attributed to the wearer by the source team. We do not have
 individual pulses or recordings to check assignment, echoes, exact
 start or reception.
+
+**Correction to clock labels.** Table 1 says UTC. The separate
+[minute archive comparison](../../SOURCES.md#s95t-norway-deployment-clocks)
+puts all three recording origins exactly two hours earlier. We retain
+the Table 1 clock throughout for reproducibility. Moving all three
+series back by 7,200 s shifts all printed times equally. Each of the
+1,964 targets keeps both donor windows and all six probabilities.
+The same hours are dropped together. This cannot identify absolute UTC.
 
 A check **after forecasting** uses positive received sonar levels
 (RL) on each pair of tags at nearest minute starts. On a and b,
@@ -101,7 +109,7 @@ The unadjusted buzz rate was lower with an A buzz, 14.15% vs
 15.34% vs 19.71%. Opposite adjustment helped b and c but hurt a.
 Its shift tail was .147. No strong evidence for avoidance.
 
-For b at 22:38:15 UTC the update raised .385 to .443 with no
+For b at 22:38:15 on Table 1 (20:38:15 on the recording clock) the update raised .385 to .443 with no
 buzz. Five minutes later it raised .331 to .374 with a buzz.
 At .5, false alarms stayed at 10, 24 and 30. Misses changed
 from 51, 41 and 15 to 50, 43 and 14. The detailed replay prints
@@ -110,9 +118,9 @@ all forecasts and both donor times.
 ## Can one period explain the result?
 
 Dropping any B gave savings −.000387 to −.000060, dropping any
-one donor −.000325 to −.000130. Deleting any UTC hour left
+one donor −.000325 to −.000130. Deleting any clock hour left
 −.000235 to −.000109. The positive hours begin at 22, 23, 00,
-01 and 04 UTC. Seven others were negative. With no buzz in B's
+01 and 04 on Table 1. Seven others were negative. With no buzz in B's
 last three minutes the change was −.000073 (1,407 forecasts).
 Requiring no positive RL on any tag in ten prior complete bins
 gave −.000187 (1,812). Also trimming 15 minutes per end left
@@ -135,7 +143,7 @@ as much (add-one tail **.194**). This post hoc check includes
 the primary, opposite, three lag alternatives and the future.
 It cannot cover all exploratory work. Rotations preserve the
 within-donor sequence cyclically but disrupt trends. They never
-supply forecast inputs. An independent calculation using UTC
+supply forecast inputs. An independent calculation using Table 1
 datetimes and Newton updates reproduced the count, all 11,784
 probabilities within 0.0000002 and the joint tail.
 
